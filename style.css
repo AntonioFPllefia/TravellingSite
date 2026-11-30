@@ -168,6 +168,24 @@ main{
     gap: 10px;
 }
 
+.travel-info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.travel-cards{
+    display: flex;
+    gap: 10px;
+    border-radius: 6px solid;
+}
+
+.additional-travel-cards{
+    display: flex;
+    gap: 10px;
+    border-radius: 8px solid;
+}
+
 button{
     width: 148px;
     height: 44px;
