@@ -208,6 +208,42 @@ button {
 }
 
 .image2 {
+  width: 1240px;
+  height: 280px;
   object-fit: cover;
   z-index: 1;
+}
+
+.hand-image{
+  z-index: 2;
+  top: 2300px;
+  left: 1025px;
+  position: absolute;
+}
+
+.banner-text{
+  width: 580px;
+  height: 152px;
+  top: 2350px;
+  left: 650px;
+  z-index: 2;
+  position: absolute;
+  color: white;
+  font-size: 28px;
+}
+
+.final-text{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.final-text2{
+  color: #2f80ed;
+}
+
+.additional-final-info{
+  display: flex;
+  justify-content: center;
+  gap: 200px;
 }
