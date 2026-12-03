@@ -40,6 +40,7 @@ main {
   left: 410px;
   color: #ffffff;
   z-index: 2;
+  padding-left: 650px;
 }
 
 .text {
@@ -52,7 +53,7 @@ main {
   position: absolute;
   color: #ffffff;
   z-index: 2;
-  padding-left: 250px;
+  padding-left: 500px;
 }
 
 .important-info {
@@ -207,9 +208,11 @@ button {
   z-index: 2;
 }
 
-.image2 {
+.banner-image {
   width: 1240px;
   height: 280px;
+  top: 2120px;
+  left: 100px;
   object-fit: cover;
   z-index: 1;
 }
@@ -246,4 +249,8 @@ button {
   display: flex;
   justify-content: center;
   gap: 200px;
+}
+
+.footer-text{
+  color: #2f80ed;
 }
